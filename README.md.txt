@@ -6,7 +6,7 @@ It explores routine vs. creative task percentages, job levels, and layoff risk d
 # How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YourUsername/AI-Job-Market-Analysis.git
+   git clone https://github.com/samjhanadahal /Analysis.git
    cd AI-Job-Market-Analysis
 
 
